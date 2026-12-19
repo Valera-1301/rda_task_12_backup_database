@@ -48,3 +48,6 @@ fi
 rm -f /tmp/shopdb_full.sql /tmp/shopdb_data.sql
 
 echo "Backup and restore procedure completed successfully."
+
+# Cron configuration example (add to crontab to run nightly at 2:00 AM):
+# 0 2 * * * /bin/bash /path/to/task.sh

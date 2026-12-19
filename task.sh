@@ -29,7 +29,7 @@ fi
 
 # --- 2. Бекап лише даних ShopDB та відновлення в ShopDBDevelopment ---
 echo "Creating data-only backup of ShopDB..."
-mysqldump -u"$DB_USER" -p"$DB_PASSWORD" --no-create-info ShopDB > /tmp/shopdb_data.sql
+mysqldump -u"$DB_USER" -p"$DB_PASSWORD" --no-create-info --skip-triggers ShopDB > /tmp/shopdb_data.sql
 
 if [ $? -ne 0 ]; then
     echo "Error: Failed to create data-only backup of ShopDB"
